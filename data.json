@@ -1,0 +1,422 @@
+{
+  "store_name": "Glow Match",
+  "currency": "USD",
+  "last_updated": "2026-08-19",
+  "note": "All prices, stock, and details below are sample catalog data for demo purposes. Replace with your live product data before production use.",
+  "products": [
+    {
+      "id": "SK001",
+      "name": "PureFoam Gel Cleanser",
+      "category": "Skincare",
+      "subcategory": "Cleanser",
+      "price": 18.00,
+      "description": "A lightweight, foaming gel cleanser that lifts away excess oil, dirt, and makeup without stripping the skin.",
+      "benefits": ["Controls excess oil", "Unclogs pores", "Leaves skin feeling fresh, not tight"],
+      "suitable_for": {
+        "skin_type": ["Oily", "Combination"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Excess oil", "Clogged pores", "Blackheads"],
+      "key_ingredients": ["Salicylic Acid", "Tea Tree Extract", "Aloe Vera"],
+      "usage_guidance": "Apply to damp skin morning and night, massage gently for 30 seconds, then rinse with lukewarm water.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/purefoam-gel-cleanser"
+    },
+    {
+      "id": "SK002",
+      "name": "Cream Comfort Hydrating Cleanser",
+      "category": "Skincare",
+      "subcategory": "Cleanser",
+      "price": 20.00,
+      "description": "A creamy, non-foaming cleanser that removes impurities while replenishing moisture.",
+      "benefits": ["Gently cleanses", "Maintains skin barrier", "Soothes tightness"],
+      "suitable_for": {
+        "skin_type": ["Dry", "Sensitive", "Normal"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Dryness", "Sensitivity", "Redness"],
+      "key_ingredients": ["Ceramides", "Glycerin", "Oat Extract"],
+      "usage_guidance": "Massage onto dry or damp face, then rinse or gently wipe off with a soft cloth. Use morning and night.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/cream-comfort-hydrating-cleanser"
+    },
+    {
+      "id": "SK003",
+      "name": "Niacinamide 10% Pore Refining Serum",
+      "category": "Skincare",
+      "subcategory": "Serum",
+      "price": 24.50,
+      "description": "A targeted serum that helps minimize the look of pores and even out skin tone.",
+      "benefits": ["Refines pores", "Balances oil production", "Brightens dull skin"],
+      "suitable_for": {
+        "skin_type": ["Oily", "Combination", "Normal"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Enlarged pores", "Uneven tone", "Excess shine"],
+      "key_ingredients": ["Niacinamide", "Zinc PCA", "Hyaluronic Acid"],
+      "usage_guidance": "Apply a few drops to clean skin morning and/or night before moisturizer. Patch test before first use.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/niacinamide-serum"
+    },
+    {
+      "id": "SK004",
+      "name": "Hyaluronic Hydra Boost Serum",
+      "category": "Skincare",
+      "subcategory": "Serum",
+      "price": 26.00,
+      "description": "A hydrating serum that plumps skin and locks in moisture using multiple molecular weights of hyaluronic acid.",
+      "benefits": ["Deep hydration", "Plumps fine lines", "Softens rough texture"],
+      "suitable_for": {
+        "skin_type": ["Dry", "Normal", "Combination", "Sensitive"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Dehydration", "Fine lines", "Dullness"],
+      "key_ingredients": ["Hyaluronic Acid", "Panthenol", "Glycerin"],
+      "usage_guidance": "Apply to damp skin morning and night, then seal with a moisturizer.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/hyaluronic-hydra-boost-serum"
+    },
+    {
+      "id": "SK005",
+      "name": "Barrier Repair Moisturizer",
+      "category": "Skincare",
+      "subcategory": "Moisturizer",
+      "price": 28.00,
+      "description": "A rich, fragrance-free cream formulated to restore and protect a compromised skin barrier.",
+      "benefits": ["Strengthens skin barrier", "Reduces sensitivity", "Long-lasting hydration"],
+      "suitable_for": {
+        "skin_type": ["Dry", "Sensitive"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Sensitivity", "Flakiness", "Barrier damage"],
+      "key_ingredients": ["Ceramides", "Cholesterol", "Fatty Acids"],
+      "usage_guidance": "Apply generously to face and neck as the last step of your morning and evening routine.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/barrier-repair-moisturizer"
+    },
+    {
+      "id": "SK006",
+      "name": "Oil-Free Mattifying Moisturizer",
+      "category": "Skincare",
+      "subcategory": "Moisturizer",
+      "price": 22.00,
+      "description": "A lightweight, gel-based moisturizer that hydrates without adding shine.",
+      "benefits": ["Controls shine", "Hydrates without heaviness", "Non-comedogenic"],
+      "suitable_for": {
+        "skin_type": ["Oily", "Combination"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Excess shine", "Clogged pores"],
+      "key_ingredients": ["Niacinamide", "Green Tea Extract", "Hyaluronic Acid"],
+      "usage_guidance": "Apply a thin layer to clean skin morning and night.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/oil-free-mattifying-moisturizer"
+    },
+    {
+      "id": "SK007",
+      "name": "Mineral Matte Sunscreen SPF 50",
+      "category": "Skincare",
+      "subcategory": "Sunscreen",
+      "price": 25.00,
+      "description": "A broad-spectrum mineral sunscreen with a soft matte finish, suitable for daily wear under makeup.",
+      "benefits": ["Broad-spectrum sun protection", "Matte finish", "Gentle on sensitive skin"],
+      "suitable_for": {
+        "skin_type": ["All skin types", "Sensitive"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Sun damage", "Premature aging"],
+      "key_ingredients": ["Zinc Oxide", "Titanium Dioxide", "Vitamin E"],
+      "usage_guidance": "Apply generously as the last step of your morning routine and reapply every 2 hours in direct sun.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/mineral-matte-sunscreen-spf50"
+    },
+    {
+      "id": "SK008",
+      "name": "Overnight Retinol Renewal Cream",
+      "category": "Skincare",
+      "subcategory": "Treatment",
+      "price": 32.00,
+      "description": "A nightly treatment cream that supports skin renewal and helps soften the look of fine lines over time.",
+      "benefits": ["Supports skin renewal", "Softens fine lines", "Improves texture over time"],
+      "suitable_for": {
+        "skin_type": ["Normal", "Combination", "Dry"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Fine lines", "Uneven texture", "Dullness"],
+      "key_ingredients": ["Encapsulated Retinol", "Squalane", "Peptides"],
+      "usage_guidance": "Use 2-3 nights per week initially, applying a pea-sized amount to clean, dry skin. Always follow with sunscreen the next morning.",
+      "availability": "Limited Stock",
+      "product_link": "https://example.com/products/overnight-retinol-renewal-cream"
+    },
+    {
+      "id": "MK001",
+      "name": "Second Skin Lightweight Foundation",
+      "category": "Makeup",
+      "subcategory": "Foundation",
+      "price": 30.00,
+      "description": "A buildable, natural-finish foundation that evens out skin tone while letting texture show through.",
+      "benefits": ["Natural, breathable finish", "Buildable coverage", "Lightweight feel"],
+      "suitable_for": {
+        "skin_type": ["Normal", "Combination", "Dry"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Uneven tone", "Dullness"],
+      "key_ingredients": ["Hyaluronic Acid", "Vitamin E"],
+      "usage_guidance": "Apply with a damp sponge or brush, building coverage in thin layers.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/second-skin-foundation"
+    },
+    {
+      "id": "MK002",
+      "name": "Velvet Matte Everyday Lipstick",
+      "category": "Makeup",
+      "subcategory": "Lipstick",
+      "price": 16.00,
+      "description": "A comfortable matte lipstick with everyday-friendly shades and a soft, non-drying finish.",
+      "benefits": ["Long-wearing matte color", "Comfortable, non-drying formula", "Everyday-friendly shade range"],
+      "suitable_for": {
+        "skin_type": ["All skin types"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Dull lip color", "Dry lips (mild)"],
+      "key_ingredients": ["Shea Butter", "Vitamin E", "Jojoba Oil"],
+      "usage_guidance": "Apply directly from bullet or with a lip brush; can be layered for more intensity.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/velvet-matte-lipstick"
+    },
+    {
+      "id": "MK003",
+      "name": "Hydra Tint Lip & Cheek Balm",
+      "category": "Makeup",
+      "subcategory": "Lip & Cheek Tint",
+      "price": 14.00,
+      "description": "A sheer, buildable balm that adds a natural flush to lips and cheeks with a dewy finish.",
+      "benefits": ["Multi-use color", "Hydrating finish", "Buildable sheer pigment"],
+      "suitable_for": {
+        "skin_type": ["Dry", "Normal", "Combination"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Dullness", "Uneven color"],
+      "key_ingredients": ["Shea Butter", "Beetroot Extract", "Vitamin E"],
+      "usage_guidance": "Dab onto lips and cheeks with fingertips and blend gently.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/hydra-tint-lip-cheek-balm"
+    },
+    {
+      "id": "MK004",
+      "name": "Featherlight Mascara",
+      "category": "Makeup",
+      "subcategory": "Mascara",
+      "price": 15.00,
+      "description": "A lengthening, smudge-resistant mascara that stays comfortable for all-day wear.",
+      "benefits": ["Lengthens lashes", "Smudge-resistant", "Lightweight feel"],
+      "suitable_for": {
+        "skin_type": ["All skin types", "Sensitive"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Flat lashes", "Smudging"],
+      "key_ingredients": ["Panthenol", "Beeswax"],
+      "usage_guidance": "Apply from root to tip in a zig-zag motion; layer for added volume.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/featherlight-mascara"
+    },
+    {
+      "id": "MK005",
+      "name": "Silk Setting Powder",
+      "category": "Makeup",
+      "subcategory": "Setting Powder",
+      "price": 20.00,
+      "description": "A finely milled translucent powder that sets makeup and blurs the look of pores.",
+      "benefits": ["Sets makeup for longer wear", "Blurs the look of pores", "Controls shine"],
+      "suitable_for": {
+        "skin_type": ["Oily", "Combination"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Excess shine", "Makeup longevity"],
+      "key_ingredients": ["Rice Powder", "Silica"],
+      "usage_guidance": "Dust lightly over makeup with a fluffy brush, focusing on the T-zone.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/silk-setting-powder"
+    },
+    {
+      "id": "HC001",
+      "name": "Moisture Repair Shampoo",
+      "category": "Haircare",
+      "subcategory": "Shampoo",
+      "price": 19.00,
+      "description": "A sulfate-free shampoo that gently cleanses while restoring softness to dry, brittle hair.",
+      "benefits": ["Restores moisture", "Gentle sulfate-free cleanse", "Reduces frizz over time"],
+      "suitable_for": {
+        "skin_type": [],
+        "hair_type": ["Dry", "Damaged", "Curly"]
+      },
+      "concerns_addressed": ["Dryness", "Frizz", "Brittleness"],
+      "key_ingredients": ["Argan Oil", "Shea Butter", "Panthenol"],
+      "usage_guidance": "Massage into wet hair and scalp, lather, and rinse thoroughly. Follow with conditioner.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/moisture-repair-shampoo"
+    },
+    {
+      "id": "HC002",
+      "name": "Balance Clarifying Shampoo",
+      "category": "Haircare",
+      "subcategory": "Shampoo",
+      "price": 18.00,
+      "description": "A gentle clarifying shampoo that removes buildup and controls excess oil at the scalp.",
+      "benefits": ["Removes buildup", "Balances oily scalp", "Leaves hair feeling light"],
+      "suitable_for": {
+        "skin_type": [],
+        "hair_type": ["Oily", "Fine"]
+      },
+      "concerns_addressed": ["Oily scalp", "Product buildup", "Limp hair"],
+      "key_ingredients": ["Tea Tree Oil", "Peppermint Extract", "Citric Acid"],
+      "usage_guidance": "Use 1-2 times per week in place of regular shampoo, massaging well into the scalp.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/balance-clarifying-shampoo"
+    },
+    {
+      "id": "HC003",
+      "name": "Deep Nourish Hair Mask",
+      "category": "Haircare",
+      "subcategory": "Hair Mask",
+      "price": 24.00,
+      "description": "An intensive weekly mask that deeply conditions dry, damaged, or chemically treated hair.",
+      "benefits": ["Deep conditioning", "Reduces breakage", "Restores softness and shine"],
+      "suitable_for": {
+        "skin_type": [],
+        "hair_type": ["Dry", "Damaged", "Color-Treated", "Curly"]
+      },
+      "concerns_addressed": ["Dryness", "Breakage", "Dullness"],
+      "key_ingredients": ["Argan Oil", "Keratin", "Coconut Oil"],
+      "usage_guidance": "Apply generously to clean, damp hair, leave on for 10-15 minutes, then rinse thoroughly. Use 1-2 times weekly.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/deep-nourish-hair-mask"
+    },
+    {
+      "id": "HC004",
+      "name": "Curl Definition Cream",
+      "category": "Haircare",
+      "subcategory": "Styling",
+      "price": 21.00,
+      "description": "A lightweight styling cream that defines curls and reduces frizz without stiffness.",
+      "benefits": ["Defines curls", "Controls frizz", "Adds soft hold without crunch"],
+      "suitable_for": {
+        "skin_type": [],
+        "hair_type": ["Curly", "Wavy"]
+      },
+      "concerns_addressed": ["Frizz", "Lack of definition"],
+      "key_ingredients": ["Shea Butter", "Flaxseed Extract", "Glycerin"],
+      "usage_guidance": "Apply to soaking wet hair, scrunching from ends to roots, then air dry or diffuse.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/curl-definition-cream"
+    },
+    {
+      "id": "HC005",
+      "name": "Scalp Soothe Leave-In Tonic",
+      "category": "Haircare",
+      "subcategory": "Scalp Care",
+      "price": 22.50,
+      "description": "A lightweight leave-in tonic that calms an itchy or sensitive scalp without weighing hair down.",
+      "benefits": ["Soothes scalp irritation", "Lightweight, non-greasy", "Supports scalp comfort"],
+      "suitable_for": {
+        "skin_type": [],
+        "hair_type": ["All hair types", "Sensitive Scalp"]
+      },
+      "concerns_addressed": ["Scalp irritation", "Itchiness"],
+      "key_ingredients": ["Aloe Vera", "Oat Extract", "Panthenol"],
+      "usage_guidance": "Apply directly to scalp after washing and gently massage in; no rinsing required.",
+      "availability": "Limited Stock",
+      "product_link": "https://example.com/products/scalp-soothe-leave-in-tonic"
+    },
+    {
+      "id": "BC001",
+      "name": "Oat Milk Sensitive Skin Body Lotion",
+      "category": "Bodycare",
+      "subcategory": "Body Lotion",
+      "price": 17.00,
+      "description": "A fragrance-free body lotion formulated to calm and hydrate easily irritated skin.",
+      "benefits": ["Calms sensitive skin", "24-hour hydration", "Fragrance-free formula"],
+      "suitable_for": {
+        "skin_type": ["Sensitive", "Dry"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Sensitivity", "Dryness", "Irritation"],
+      "key_ingredients": ["Colloidal Oatmeal", "Ceramides", "Glycerin"],
+      "usage_guidance": "Apply to clean skin daily, especially after bathing while skin is still damp.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/oat-milk-sensitive-body-lotion"
+    },
+    {
+      "id": "BC002",
+      "name": "Whipped Shea Body Butter",
+      "category": "Bodycare",
+      "subcategory": "Body Butter",
+      "price": 19.50,
+      "description": "A rich, whipped body butter that deeply nourishes very dry skin, especially in colder months.",
+      "benefits": ["Intense nourishment", "Softens rough patches", "Rich, long-lasting hydration"],
+      "suitable_for": {
+        "skin_type": ["Dry", "Normal"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Severe dryness", "Rough texture"],
+      "key_ingredients": ["Shea Butter", "Cocoa Butter", "Jojoba Oil"],
+      "usage_guidance": "Massage into skin as needed, focusing on elbows, knees, and other dry areas.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/whipped-shea-body-butter"
+    },
+    {
+      "id": "BC003",
+      "name": "Citrus Glow Exfoliating Body Scrub",
+      "category": "Bodycare",
+      "subcategory": "Body Scrub",
+      "price": 16.50,
+      "description": "A gentle exfoliating scrub with a bright citrus scent that smooths and refreshes skin.",
+      "benefits": ["Smooths rough skin", "Removes dead skin buildup", "Refreshing citrus scent"],
+      "suitable_for": {
+        "skin_type": ["Normal", "Oily", "Combination"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Rough texture", "Dullness", "Ingrown hairs (mild)"],
+      "key_ingredients": ["Sugar Crystals", "Sweet Almond Oil", "Citrus Extract"],
+      "usage_guidance": "Massage onto damp skin in circular motions 2-3 times per week, then rinse well.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/citrus-glow-body-scrub"
+    },
+    {
+      "id": "BC004",
+      "name": "Calm & Repair Body Wash",
+      "category": "Bodycare",
+      "subcategory": "Body Wash",
+      "price": 14.50,
+      "description": "A soap-free, pH-balanced body wash designed to cleanse without disrupting sensitive skin.",
+      "benefits": ["Gentle, soap-free cleanse", "Maintains skin's natural barrier", "Fragrance-free option"],
+      "suitable_for": {
+        "skin_type": ["Sensitive", "Dry", "Normal"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Sensitivity", "Dryness", "Irritation"],
+      "key_ingredients": ["Colloidal Oatmeal", "Glycerin", "Panthenol"],
+      "usage_guidance": "Lather onto damp skin with hands or a soft cloth, then rinse thoroughly.",
+      "availability": "In Stock",
+      "product_link": "https://example.com/products/calm-repair-body-wash"
+    },
+    {
+      "id": "BC005",
+      "name": "Firming Body Oil",
+      "category": "Bodycare",
+      "subcategory": "Body Oil",
+      "price": 23.00,
+      "description": "A fast-absorbing dry body oil that leaves skin soft and subtly radiant without feeling greasy.",
+      "benefits": ["Fast-absorbing, non-greasy", "Adds subtle radiance", "Nourishes and softens skin"],
+      "suitable_for": {
+        "skin_type": ["Normal", "Dry", "Combination"],
+        "hair_type": []
+      },
+      "concerns_addressed": ["Dryness", "Dullness", "Loss of elasticity (cosmetic)"],
+      "key_ingredients": ["Sweet Almond Oil", "Vitamin E", "Rosehip Oil"],
+      "usage_guidance": "Massage into damp skin after showering, focusing on areas prone to dryness.",
+      "availability": "Limited Stock",
+      "product_link": "https://example.com/products/firming-body-oil"
+    }
+  ]
+}
